@@ -1,0 +1,281 @@
+.login-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  color: #718096;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+/* Main Tabs */
+.main-tabs {
+  display: flex;
+  background: #f7fafc;
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 30px;
+}
+
+.main-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.main-tab.active {
+  background: white;
+  color: #4299e1;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.main-tab:hover {
+  background: #edf2f7;
+}
+
+/* Admin Tabs */
+.admin-tabs {
+  display: flex;
+  background: #e2e8f0;
+  border-radius: 8px;
+  padding: 3px;
+  margin-bottom: 25px;
+}
+
+.admin-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.admin-tab.active {
+  background: white;
+  color: #4299e1;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Forms */
+.login-form {
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #2d3748;
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4299e1;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+}
+
+.form-group input.error-border {
+  border-color: #e53e3e;
+}
+
+.error {
+  color: #e53e3e;
+  font-size: 0.8rem;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Buttons */
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.customer-proceed {
+  background: #48bb78;
+  color: white;
+}
+
+.customer-proceed:hover:not(:disabled) {
+  background: #38a169;
+  transform: translateY(-1px);
+}
+
+.admin-login {
+  background: #4299e1;
+  color: white;
+}
+
+.admin-login:hover:not(:disabled) {
+  background: #3182ce;
+  transform: translateY(-1px);
+}
+
+.admin-signup {
+  background: #9f7aea;
+  color: white;
+}
+
+.admin-signup:hover:not(:disabled) {
+  background: #805ad5;
+  transform: translateY(-1px);
+}
+
+/* Info Boxes */
+.customer-info {
+  background: #f0fff4;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #48bb78;
+}
+
+.customer-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #2f855a;
+}
+
+.demo-credentials {
+  background: #ebf8ff;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #4299e1;
+  margin-top: 20px;
+}
+
+.demo-credentials p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #2c5282;
+}
+
+.demo-credentials code {
+  background: #bee3f8;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+  color: #2c5282;
+}
+
+.demo-note {
+  font-style: italic;
+  margin-top: 10px !important;
+  color: #4a5568 !important;
+}
+
+/* Quick Actions */
+.quick-actions {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.seed-data-btn {
+  width: 100%;
+  background: #ed8936;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  margin-bottom: 10px;
+}
+
+.seed-data-btn:hover {
+  background: #dd6b20;
+}
+
+.seed-note {
+  color: #a0aec0;
+  font-size: 0.8rem;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+  
+  .login-title {
+    font-size: 2rem;
+  }
+  
+  .main-tab, .admin-tab {
+    font-size: 0.9rem;
+    padding: 10px 8px;
+  }
+}
+
+/* Animation for loading state */
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+.login-btn:disabled {
+  animation: pulse 1.5s infinite;
+}
